@@ -9,7 +9,7 @@ do curso.
 - ✅ 5 projetos de Python puro concluídos (lógica, laços, arquivos)
 - 🎯 Buscando: Estágio ou Jovem Aprendiz em TI
 - 🌐 Inglês intermediário
-- 📫 Contato: [Leotakachi27@gmail.com](mailto:Leotakachi27@gmail.com) · [(https://www.linkedin.com/in/leonardo-takachi-65b5243bb/)
+- 📫 Contato: [Leotakachi27@gmail.com](mailto:Leotakachi27@gmail.com) · [LinkedIn](https://www.linkedin.com/in/leonardo-takachi-65b5243bb/)
 
 ## Projetos Pessoais
 
@@ -28,4 +28,8 @@ do curso.
 | [mission-control-ai](https://github.com/LeonardoTakachi/mission-control-ai) | Simulador de monitoramento de missão espacial em Python, com lógica de risco e relatórios automáticos |
 | [GS_SERS](https://github.com/LeonardoTakachi/GS_SERS) | Plataforma de análise operacional em contexto de missão espacial |
 | [GS_DSA](https://github.com/LeonardoTakachi/GS_DSA) | Projeto de Estrutura de Dados e Algoritmos (dupla, 1º semestre) |
-| [GS_COA](https://github.com/LeonardoTakachi/GS_COA) | Sistema IoT para Monitoramento de Cápsula Espacial|
+| [GS_COA](https://github.com/LeonardoTakachi/GS_COA) | [PENDENTE — preciso que você me diga do que se trata pra escrever a descrição real] |
+| [Sprint01-DSA](https://github.com/LeonardoTakachi/Sprint01-DSA) | [PENDENTE — mesma coisa; esse ainda tem a inconsistência de linguagem CSS que não expliquei] |
+| [Sprint02-Data-Structures-and-Algorithms](https://github.com/LeonardoTakachi/Sprint02-DSA) | Sistema de gerenciamento de recarga de veículos elétricos, simulando um cenário de "smart charging" com múltiplas sessões concorrendo pela potência limitada de uma estação (projeto em equipe) |
+| [Sprint02-Computer-Science](https://github.com/LeonardoTakachi/Sprint02-Computer-Science) | Algoritmo de controle de segurança do sistema GoodWe ChargeGrid, que decide se libera ou não o carregamento de um veículo elétrico (projeto em equipe) |
+| [Sprint02-Modelagem-Linear-ML](https://github.com/LeonardoTakachi/Sprint02-Modelagem-Linear-ML) | Análise exploratória de uma base de sessões de recarga de veículos elétricos (tipo de carregador, energia consumida, tempo de recarga, custo, horário, status) (projeto em equipe) |
