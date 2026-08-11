@@ -1,18 +1,14 @@
 # Olá, eu sou o Leonardo 👋
-
 Estudante de Ciência da Computação na FIAP (2º semestre), construindo minha base
 como desenvolvedor um projeto de cada vez — documentando tudo aqui no GitHub
 enquanto avanço em uma trilha de projetos pessoais, alinhada com as disciplinas
 do curso.
-
 - 🔭 Praticando agora: estruturas de dados e algoritmos em Python
-- ✅ 5 projetos de Python puro concluídos (lógica, laços, arquivos)
+- ✅ 6 projetos de Python puro concluídos (lógica, laços, arquivos, algoritmos)
 - 🎯 Buscando: Estágio ou Jovem Aprendiz em TI
 - 🌐 Inglês intermediário
 - 📫 Contato: [Leotakachi27@gmail.com](mailto:Leotakachi27@gmail.com) · [LinkedIn](https://www.linkedin.com/in/leonardo-takachi-65b5243bb/)
-
 ## Projetos Pessoais
-
 | Projeto | O que faz | Stack |
 |---|---|---|
 | [Conversor de Temperatura](https://github.com/LeonardoTakachi/Conversor-Temperatura) | Converte entre Celsius, Fahrenheit e Kelvin via terminal | Python |
@@ -20,15 +16,15 @@ do curso.
 | [Jogo da Forca](https://github.com/LeonardoTakachi/Jogo-da-Forca) | Forca no terminal com desenho ASCII da forca | Python |
 | [Sistema de Notas](https://github.com/LeonardoTakachi/Sistema-de-Notas-de-Aluno) | Gerencia notas de alunos usando listas de dicionários | Python |
 | [Gerenciador de Tarefas em Arquivo](https://github.com/LeonardoTakachi/Gerenciador-de-Tarefas-em-Arquivo-Texto) | CRUD de tarefas com persistência em arquivo (salvar/carregar) | Python |
-
+| [Validador de CPF](https://github.com/LeonardoTakachi/Validador-de-CPF) | Valida CPFs usando o algoritmo oficial de dígitos verificadores (pesos e módulo 11) | Python |
 ## Projetos acadêmicos (FIAP)
-
 | Projeto | O que é |
 |---|---|
 | [mission-control-ai](https://github.com/LeonardoTakachi/mission-control-ai) | Simulador de monitoramento de missão espacial em Python, com lógica de risco e relatórios automáticos |
 | [GS_SERS](https://github.com/LeonardoTakachi/GS_SERS) | Plataforma de análise operacional em contexto de missão espacial |
 | [GS_DSA](https://github.com/LeonardoTakachi/GS_DSA) | Projeto de Estrutura de Dados e Algoritmos (dupla, 1º semestre) |
-| [GS_COA](https://github.com/LeonardoTakachi/GS_COA) | Sistema IoT para Monitoramento de Cápsula Espacial |
+| [GS_COA](https://github.com/LeonardoTakachi/GS_COA) | [PENDENTE — preciso que você me diga do que se trata pra escrever a descrição real] |
+| [Sprint01-DSA](https://github.com/LeonardoTakachi/Sprint01-DSA) | [PENDENTE — mesma coisa; esse ainda tem a inconsistência de linguagem CSS que não expliquei] |
 | [Sprint02-Data-Structures-and-Algorithms](https://github.com/LeonardoTakachi/Sprint02-DSA) | Sistema de gerenciamento de recarga de veículos elétricos, simulando um cenário de "smart charging" com múltiplas sessões concorrendo pela potência limitada de uma estação (projeto em equipe) |
 | [Sprint02-Computer-Science](https://github.com/LeonardoTakachi/Sprint02-Computer-Science) | Algoritmo de controle de segurança do sistema GoodWe ChargeGrid, que decide se libera ou não o carregamento de um veículo elétrico (projeto em equipe) |
 | [Sprint02-Modelagem-Linear-ML](https://github.com/LeonardoTakachi/Sprint02-Modelagem-Linear-ML) | Análise exploratória de uma base de sessões de recarga de veículos elétricos (tipo de carregador, energia consumida, tempo de recarga, custo, horário, status) (projeto em equipe) |
