@@ -4,7 +4,7 @@ como desenvolvedor um projeto de cada vez — documentando tudo aqui no GitHub
 enquanto avanço em uma trilha de projetos pessoais, alinhada com as disciplinas
 do curso.
 - 🔭 Praticando agora: estruturas de dados e algoritmos em Python
-- ✅ 6 projetos de Python puro concluídos (lógica, laços, arquivos, algoritmos)
+- ✅ 7 projetos de Python puro concluídos (lógica, laços, arquivos, algoritmos)
 - 🎯 Buscando: Estágio ou Jovem Aprendiz em TI
 - 🌐 Inglês intermediário
 - 📫 Contato: [Leotakachi27@gmail.com](mailto:Leotakachi27@gmail.com) · [LinkedIn](https://www.linkedin.com/in/leonardo-takachi-65b5243bb/)
@@ -17,6 +17,7 @@ do curso.
 | [Sistema de Notas](https://github.com/LeonardoTakachi/Sistema-de-Notas-de-Aluno) | Gerencia notas de alunos usando listas de dicionários | Python |
 | [Gerenciador de Tarefas em Arquivo](https://github.com/LeonardoTakachi/Gerenciador-de-Tarefas-em-Arquivo-Texto) | CRUD de tarefas com persistência em arquivo (salvar/carregar) | Python |
 | [Validador de CPF](https://github.com/LeonardoTakachi/Validador-de-CPF) | Valida CPFs usando o algoritmo oficial de dígitos verificadores (pesos e módulo 11) | Python |
+| [Algoritmos de Ordenação](https://github.com/LeonardoTakachi/Algoritmos-de-Ordenacao) | Implementa Bubble Sort, Merge Sort e Quick Sort com benchmarking de complexidade | Python |
 ## Projetos acadêmicos (FIAP)
 | Projeto | O que é |
 |---|---|
