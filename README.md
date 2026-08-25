@@ -3,9 +3,8 @@
 # Olá, eu sou o Leonardo 👋
 
 Estudante de Ciência da Computação na FIAP (2º semestre), construindo minha base
-em TI um projeto de cada vez — documentando tudo aqui no GitHub
-enquanto avanço projetos pessoais, alinhada com as disciplinas
-do curso.
+em TI um projeto de cada vez — documentando tudo aqui no GitHub enquanto avanço
+em projetos pessoais, alinhados com as disciplinas do curso.
 
 [![Email](https://img.shields.io/badge/Email-Leotakachi27%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Leotakachi27@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonardo%20Takachi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-takachi-65b5243bb/)
