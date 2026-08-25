@@ -3,7 +3,7 @@
 # Olá, eu sou o Leonardo 👋
 
 Estudante de Ciência da Computação na FIAP (2º semestre), construindo minha base
-em TI um projeto de cada vez — documentando tudo aqui no GitHub enquanto avanço
+em TI um projeto de cada vez e desenvolvendo projetos acadêmicos — documentando tudo aqui no GitHub enquanto avanço
 em projetos pessoais, alinhados com as disciplinas do curso.
 
 [![Email](https://img.shields.io/badge/Email-Leotakachi27%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Leotakachi27@gmail.com)
