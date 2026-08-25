@@ -3,8 +3,8 @@
 # Olá, eu sou o Leonardo 👋
 
 Estudante de Ciência da Computação na FIAP (2º semestre), construindo minha base
-como desenvolvedor um projeto de cada vez — documentando tudo aqui no GitHub
-enquanto avanço em uma trilha de projetos pessoais, alinhada com as disciplinas
+em TI um projeto de cada vez — documentando tudo aqui no GitHub
+enquanto avanço projetos pessoais, alinhada com as disciplinas
 do curso.
 
 [![Email](https://img.shields.io/badge/Email-Leotakachi27%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Leotakachi27@gmail.com)
@@ -14,7 +14,7 @@ do curso.
 
 - 🔭 Praticando agora: estruturas de dados e algoritmos em Python
 - ✅ 7 projetos de Python puro concluídos (lógica, laços, arquivos, algoritmos)
-- 🎯 Buscando: Estágio ou Jovem Aprendiz em TI
+- 🎯 Buscando: Estágio
 - 🌐 Inglês intermediário
 
 <div align="center">
