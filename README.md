@@ -1,8 +1,8 @@
 # Leonardo Takachi
 
-Estudante de **Ciência da Computação na FIAP**, com foco em desenvolvimento de software e construção de uma base sólida em programação, algoritmos, estruturas de dados e backend.
+Estudante de **Ciência da Computação na FIAP**, com foco em desenvolvimento de software e construção de uma base sólida em programação, algoritmos, estruturas de dados, análise de dados e backend.
 
-Atualmente desenvolvo projetos acadêmicos e pessoais principalmente com **Python**, aplicando conceitos de lógica, programação orientada a objetos, testes, análise de complexidade e resolução de problemas.
+Atualmente desenvolvo projetos acadêmicos e pessoais principalmente com **Python**, aplicando conceitos de lógica, programação orientada a objetos, testes, análise de complexidade, estatística e resolução de problemas.
 
 ## 🎯 Atualmente
 
@@ -29,7 +29,10 @@ Atualmente desenvolvo projetos acadêmicos e pessoais principalmente com **Pytho
 - HTML e CSS
 - Flask
 - Pandas
+- NumPy
 - Matplotlib
+- SciPy
+- scikit-learn
 
 ## 🚀 Projetos em destaque
 
@@ -38,6 +41,12 @@ Atualmente desenvolvo projetos acadêmicos e pessoais principalmente com **Pytho
 Sistema em Python para gerenciamento de sessões de recarga de veículos elétricos, com **POO, Smart Charging, tarifação dinâmica, busca sequencial, Bubble Sort, análise Big-O, testes automatizados e simulação educacional de eventos OCPP**.
 
 **Tecnologias:** Python · OOP · Data Structures · Algorithms · unittest
+
+### 📊 [EV Charging Statistical Analysis](https://github.com/LeonardoTakachi/ev-charging-statistical-analysis)
+
+Análise estatística e de Machine Learning aplicada a sessões de recarga de veículos elétricos. O projeto inclui **EDA, probabilidade, diagnóstico de normalidade, regressão linear com treino/teste, MAE, RMSE, R², baseline, análise de resíduos, testes automatizados e CI com GitHub Actions**.
+
+**Tecnologias:** Python · Pandas · NumPy · SciPy · scikit-learn · Matplotlib · Pytest
 
 ### 🌐 [GoodWe Charge Simulator](https://github.com/LeonardoTakachi/goodwe-charge-simulator)
 
@@ -56,12 +65,6 @@ Implementação manual e comparação de **Bubble Sort, Merge Sort e Quick Sort*
 Projeto acadêmico de chatbot para suporte técnico em infraestrutura de recarga elétrica, explorando conceitos de **RAG, LLMs e processamento de documentos**.
 
 **Tecnologias:** Python · IA Generativa · RAG · LLM
-
-### 📈 [Análise de Dados de Recarga](https://github.com/LeonardoTakachi/Sprint02-Modelagem-Linear-ML)
-
-Análise exploratória e estatística de sessões de recarga de veículos elétricos utilizando visualizações e medidas descritivas.
-
-**Tecnologias:** Python · Pandas · Matplotlib · Estatística
 
 ## 📚 Formação
 
