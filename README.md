@@ -101,7 +101,7 @@ Previsão de conclusão: **novembro de 2029**
 ## 🌎 Idiomas
 
 - **Português:** nativo
-- **Inglês:** intermediário, com capacidade de conversação
+- **Inglês:** intermediário, com capacidade de conversação e leitura técnica
 
 ## 📫 Contato
 
