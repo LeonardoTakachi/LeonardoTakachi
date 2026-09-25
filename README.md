@@ -71,27 +71,12 @@ Sistema em Python para gerenciamento de sessões de recarga de veículos elétri
 
 ---
 
-### 📊 [Algoritmos de Ordenação](https://github.com/LeonardoTakachi/Algoritmos-de-Ordenacao)
-
-Implementação manual de **Bubble Sort, Merge Sort e Quick Sort**, com benchmarking e comparação de complexidade para diferentes tamanhos de entrada.
-
-`Python` `Recursion` `Algorithms` `Big-O` `Benchmarking`
-
----
-
 ### 🤖 [GoodWe ChargeOps AI Chatbot](https://github.com/LeonardoTakachi/goodwe-chargeops-rag-chatbot)
 
 Projeto acadêmico de chatbot voltado a suporte técnico em infraestrutura de recarga elétrica, explorando conceitos de **RAG, LLMs e processamento de documentos**.
 
 `Python` `Generative AI` `RAG` `LLM`
 
----
-
-### 🌐 [GoodWe Charge Simulator](https://github.com/LeonardoTakachi/goodwe-charge-simulator)
-
-Aplicação web para simulação de sessões de recarga de veículos elétricos, com regras de tarifação, cálculos de consumo, validação de formulários e interface interativa.
-
-`HTML` `CSS` `JavaScript` `DOM` `Data Validation`
 
 ## 📚 Formação
 
