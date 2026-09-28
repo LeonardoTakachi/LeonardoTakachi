@@ -81,7 +81,7 @@ Projeto acadêmico de chatbot voltado a suporte técnico em infraestrutura de re
 ## 📚 Formação
 
 **Bacharelado em Ciência da Computação — FIAP**  
-Previsão de conclusão: **novembro de 2029**
+Previsão de conclusão: **dezembro de 2029**
 
 ## 🌎 Idiomas
 
