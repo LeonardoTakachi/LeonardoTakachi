@@ -55,6 +55,18 @@ Atualmente procuro minha **primeira oportunidade de estágio em Tecnologia**, co
 
 ## 🚀 Projetos em destaque
 
+### ⚡ [ChargeGrid Intelligence — FIAP × GoodWe](https://github.com/LeonardoTakachi/FIAP-Challenge-GoodWe-ChargeHub-Intelligence)
+
+Plataforma web full stack desenvolvida para o **FIAP EV Challenge 2026 em parceria com a GoodWe**, simulando uma rede inteligente de carregamento de veículos elétricos em ambientes comerciais. Inclui **autenticação, cadastro de veículos, simulação de recarga, tarifação dinâmica, cupons, pagamentos, assinatura VIP, histórico de sessões e assistente de IA com Google Gemini**.
+
+O projeto combina regras de negócio para **horário de pico, demanda, carregadores e ofertas** com uma aplicação Flask integrada a banco de dados e publicada no Render.
+
+🔗 **[Demo ao vivo](https://fiap-challenge-goodwe-chargehub.onrender.com)**
+
+`Python` `Flask` `Flask-SQLAlchemy` `SQLite` `Google Gemini API` `JavaScript` `HTML` `CSS` `Gunicorn` `Render`
+
+---
+
 ### 📊 [EV Charging Statistical Analysis](https://github.com/LeonardoTakachi/ev-charging-statistical-analysis)
 
 Evolução de um projeto acadêmico para uma análise de portfólio mais completa, com **EDA, probabilidade, diagnóstico de normalidade, regressão linear com divisão treino/teste, MAE, RMSE, R², baseline, análise de resíduos, testes automatizados e CI com GitHub Actions**.
