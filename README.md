@@ -13,4 +13,4 @@
 - Estatística e regressão linear · Statistics and linear regression
 - IA aplicada (LLMs e RAG) · Applied AI (LLMs and RAG)
 
-📫 [LinkedIn](https://www.linkedin.com/in/leonardo-takachi-65b5243bb) · leotakachi27@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/leonardotakachi) · leotakachi27@gmail.com
