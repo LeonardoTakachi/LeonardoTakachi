@@ -1,16 +1,21 @@
 # Leonardo Takachi
 
-🇧🇷 Estudante de Ciência da Computação na FIAP (conclusão prevista em dez/2029), em São Paulo. Trabalho com dados: consultas em SQL, pipelines, automações e relatórios.
+🇧🇷 Estudante de Ciência da Computação na FIAP (conclusão prevista em dez/2029), em São Paulo. Construo aplicações web em Python e trabalho com dados e IA aplicada.
 
-🇺🇸 Computer Science student at FIAP (expected Dec 2029), based in São Paulo. I work with data: SQL queries, pipelines, automations and reports.
+🇺🇸 Computer Science student at FIAP (expected Dec 2029), based in São Paulo. I build web apps in Python and work with data and applied AI.
+
+### Projetos em destaque · Featured projects
+- **[ChargeGrid Intelligence](https://github.com/LeonardoTakachi/FIAP-Challenge-GoodWe-ChargeHub-Intelligence)**: plataforma web para recarga de veículos elétricos, criada no FIAP EV Challenge 2026 com a GoodWe, em equipe de 4 pessoas · EV charging web platform built for the FIAP EV Challenge 2026 with GoodWe, in a team of 4. Flask · SQLAlchemy · Gemini API · Render · [demo](https://fiap-challenge-goodwe-chargehub.onrender.com)
+- **[RAG chatbot](https://github.com/LeonardoTakachi/goodwe-chargeops-rag-chatbot)**: responde perguntas a partir de documentação técnica · answers questions from technical documentation. LLM · ChromaDB
 
 ### Tecnologias · Tech stack
-- **SQL (T-SQL)** · **Python** · **Microsoft Fabric** · **Power BI** · **n8n** · **Claude**
-- Pandas · NumPy · scikit-learn · Git
+- **Desenvolvimento · Development:** Python · Flask · FastAPI · SQLAlchemy · Git
+- **Dados · Data:** SQL (T-SQL) · Pandas · NumPy · Power BI · Microsoft Fabric
+- **IA · AI:** LLMs · RAG · LangGraph · scikit-learn
+- **Automação · Automation:** n8n · APIs
 
 ### Estudando · Currently studying
 - Estruturas de dados e algoritmos · Data structures and algorithms
-- Estatística e regressão linear · Statistics and linear regression
 - IA aplicada (LLMs e RAG) · Applied AI (LLMs and RAG)
 
 📫 [LinkedIn](https://www.linkedin.com/in/leonardotakachi) · leotakachi27@gmail.com
